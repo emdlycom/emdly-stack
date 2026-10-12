@@ -1,6 +1,6 @@
 {
     "generated": "2026-10-12",
-    "count": 76,
+    "count": 78,
     "skills": [
         {
             "id": "cartlift/abandoned-cart-sequence",
@@ -963,6 +963,21 @@
             "raw": "https://emdly.com/raw/talentloop/take-home-grader.md"
         },
         {
+            "id": "launifycorp/candidate-social-research",
+            "name": "candidate-social-research",
+            "category": "Research",
+            "category_slug": "research",
+            "path": "research/candidate-social-research.md",
+            "description": "You own one outcome: a written findings summary that tells HR what a candidate's public LinkedIn, Instagram, Facebook and TikTok presence shows about two things, jobrelevant conduct and credential acc...",
+            "version": "v1",
+            "license": "MIT",
+            "recommended": false,
+            "security_checked": true,
+            "updated": "2026-10-12",
+            "url": "https://emdly.com/skills/launifycorp/candidate-social-research",
+            "raw": "https://emdly.com/raw/launifycorp/candidate-social-research.md"
+        },
+        {
             "id": "launifycorp/competitor-landscape-brief",
             "name": "competitor-landscape-brief",
             "category": "Research",
@@ -1111,6 +1126,21 @@
             "updated": "2026-09-15",
             "url": "https://emdly.com/skills/launifycorp/sklik-campaign-audit",
             "raw": "https://emdly.com/raw/launifycorp/sklik-campaign-audit.md"
+        },
+        {
+            "id": "launifycorp/invoice-email-drive-sorter",
+            "name": "invoice-email-drive-sorter",
+            "category": "Productivity",
+            "category_slug": "productivity",
+            "path": "productivity/invoice-email-drive-sorter.md",
+            "description": "You own one outcome: every invoice received by email for the agreed period is saved as one correctly named file in Google Drive under /Invoices/YYYY/MM/, and each one is reconciled against the bank st...",
+            "version": "v1",
+            "license": "MIT",
+            "recommended": false,
+            "security_checked": true,
+            "updated": "2026-10-12",
+            "url": "https://emdly.com/skills/launifycorp/invoice-email-drive-sorter",
+            "raw": "https://emdly.com/raw/launifycorp/invoice-email-drive-sorter.md"
         },
         {
             "id": "launifycorp/meeting-notes-to-tasks",

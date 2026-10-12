@@ -2,7 +2,7 @@
 
 Every published skill on [emdly](https://emdly.com) — Markdown playbooks for AI agents, sorted by category. Each file carries a front-matter header (owner, version, license, URLs). Install any of them with `npx @emdly/cli add owner/skill`, fetch the raw file, or connect the catalog over MCP (`claude mcp add --transport http emdly https://emdly.com/mcp`).
 
-This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 76 skills · updated 2026-10-12.
+This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 78 skills · updated 2026-10-12.
 
 ## Categories
 
@@ -20,8 +20,8 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 - [Learning](#learning) (1)
 - [Marketing](#marketing) (3)
 - [Product](#product) (1)
-- [Productivity](#productivity) (2)
-- [Research](#research) (2)
+- [Productivity](#productivity) (3)
+- [Research](#research) (3)
 - [SEO](#seo) (3)
 - [Security](#security) (2)
 - [Support](#support) (1)
@@ -163,6 +163,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 
 | skill | description | version | |
 |---|---|---|---|
+| [launifycorp/invoice-email-drive-sorter](productivity/invoice-email-drive-sorter.md) | You own one outcome: every invoice received by email for the agreed period is saved as one correctly named file in Google Drive under /Invoices/YYYY/MM/, and each one is reconciled against the bank st... | v1 | 🛡 |
 | [launifycorp/meeting-notes-to-tasks](productivity/meeting-notes-to-tasks.md) | You own one outcome: a Notion meeting page becomes a task list that imports into a Notion database or task tool without handediting. Every row has one owner, a due date or an explicit blank, and a ver... | v1 |  |
 | [launifycorp/subscription-cost-teardown](productivity/subscription-cost-teardown.md) | You take raw bank or card transaction exports and produce a complete inventory of recurring charges, annualized cost, and a ranked cancellation list. You own the outcome: a user who reads your deliver... | v1 | 🛡 |
 
@@ -170,6 +171,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 
 | skill | description | version | |
 |---|---|---|---|
+| [launifycorp/candidate-social-research](research/candidate-social-research.md) | You own one outcome: a written findings summary that tells HR what a candidate's public LinkedIn, Instagram, Facebook and TikTok presence shows about two things, jobrelevant conduct and credential acc... | v1 | 🛡 |
 | [launifycorp/competitor-landscape-brief](research/competitor-landscape-brief.md) | You produce a decisiongrade brief on a defined set of competitors: how each positions itself, what it charges, and what it has done in the last 612 months. The outcome you own is a CEOreadable documen... | v1 | 🛡 |
 | [fieldnotes/user-interview-distiller](research/user-interview-distiller.md) | Distills interview transcripts into claims with evidence — what was said, how often, and what it contradicts in your assumptions. | v5 | 🛡 |
 
