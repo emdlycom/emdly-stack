@@ -2,7 +2,7 @@
 
 Every published skill on [emdly](https://emdly.com) — Markdown playbooks for AI agents, sorted by category. Each file carries a front-matter header (owner, version, license, URLs). Install any of them with `npx @emdly/cli add owner/skill`, fetch the raw file, or connect the catalog over MCP (`claude mcp add --transport http emdly https://emdly.com/mcp`).
 
-This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 78 skills · updated 2026-10-12.
+This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 79 skills · updated 2026-12-26.
 
 ## Categories
 
@@ -14,7 +14,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 - [Docs & changelogs](#docs-changelogs) (3)
 - [Ecommerce](#ecommerce) (10)
 - [Email & outreach](#email-outreach) (5)
-- [Finance](#finance) (1)
+- [Finance](#finance) (2)
 - [Game development](#game-development) (2)
 - [Hiring](#hiring) (1)
 - [Learning](#learning) (1)
@@ -125,6 +125,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 | skill | description | version | |
 |---|---|---|---|
 | [ledgerline/burn-rate-analyst](finance/burn-rate-analyst.md) | Reads a monthly P&L export and reports runway, burn trends and the three line items moving fastest — with the math shown. | v4 | 🛡 |
+| [launifycorp/thirteen-week-cash-forecast](finance/thirteen-week-cash-forecast.md) | Builds a rolling 13-week cash forecast from the bank balance, open invoices, bills, payroll and tax dates. Dates receipts by how late each customer really pays, finds the exact day the balance drops under your floor, and runs two stress cases. Output: a sourced CSV ledger, a calculation script, and a one-page report with the low point, options with last dates to act, and open questions. Also explains last week's variance. | v1 | 🛡 |
 
 ## Game development
 

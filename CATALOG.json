@@ -1,6 +1,6 @@
 {
-    "generated": "2026-10-12",
-    "count": 78,
+    "generated": "2026-12-26",
+    "count": 79,
     "skills": [
         {
             "id": "cartlift/abandoned-cart-sequence",
@@ -211,6 +211,21 @@
             "updated": "2026-08-30",
             "url": "https://emdly.com/skills/ledgerline/burn-rate-analyst",
             "raw": "https://emdly.com/raw/ledgerline/burn-rate-analyst.md"
+        },
+        {
+            "id": "launifycorp/thirteen-week-cash-forecast",
+            "name": "thirteen-week-cash-forecast",
+            "category": "Finance",
+            "category_slug": "finance",
+            "path": "finance/thirteen-week-cash-forecast.md",
+            "description": "Builds a rolling 13-week cash forecast from the bank balance, open invoices, bills, payroll and tax dates. Dates receipts by how late each customer really pays, finds the exact day the balance drops under your floor, and runs two stress cases. Output: a sourced CSV ledger, a calculation script, and a one-page report with the low point, options with last dates to act, and open questions. Also explains last week's variance.",
+            "version": "v1",
+            "license": "MIT",
+            "recommended": false,
+            "security_checked": true,
+            "updated": "2026-12-26",
+            "url": "https://emdly.com/skills/launifycorp/thirteen-week-cash-forecast",
+            "raw": "https://emdly.com/raw/launifycorp/thirteen-week-cash-forecast.md"
         },
         {
             "id": "kernelpanic/commit-message-editor",
