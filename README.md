@@ -2,7 +2,7 @@
 
 Every published skill on [emdly](https://emdly.com) — Markdown playbooks for AI agents, sorted by category. Each file carries a front-matter header (owner, version, license, URLs). Install any of them with `npx @emdly/cli add owner/skill`, fetch the raw file, or connect the catalog over MCP (`claude mcp add --transport http emdly https://emdly.com/mcp`).
 
-This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 79 skills · updated 2026-12-26.
+This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 80 skills · updated 2026-12-27.
 
 ## Categories
 
@@ -23,7 +23,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 - [Productivity](#productivity) (3)
 - [Research](#research) (3)
 - [SEO](#seo) (3)
-- [Security](#security) (2)
+- [Security](#security) (3)
 - [Support](#support) (1)
 - [Team ops](#team-ops) (2)
 - [Ticket ops](#ticket-ops) (3)
@@ -189,6 +189,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 | skill | description | version | |
 |---|---|---|---|
 | [nullptr/dependency-cve-triage](security/dependency-cve-triage.md) | Triages a vulnerability report (Dependabot, npm audit, composer audit) — reachable or not, exploitable in this app or not, and what to do this week versus later. | v4 | 🛡 |
+| [launifycorp/saas-access-review](security/saas-access-review.md) | Runs a periodic user access review across a company's SaaS tools. Matches every account to the HR list, flags leavers, movers, unused, unknown and ownerless robot accounts, and assigns an independent reviewer to each row. Output: a decision ledger, two scripts that check completeness and prove removals from a second export, and a report with evidence for the auditor. People make every decision, and nothing is removed without a yes. | v1 | 🛡 |
 | [nullptr/threat-model-sketch](security/threat-model-sketch.md) | Sketches a threat model for a feature from its description and data flow — assets, entry points, top threats by STRIDE, and the mitigation that exists or is missing. | v4 | 🛡 |
 
 ## Support

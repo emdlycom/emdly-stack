@@ -1,6 +1,6 @@
 {
-    "generated": "2026-12-26",
-    "count": 79,
+    "generated": "2026-12-27",
+    "count": 80,
     "skills": [
         {
             "id": "cartlift/abandoned-cart-sequence",
@@ -421,6 +421,21 @@
             "updated": "2026-08-30",
             "url": "https://emdly.com/skills/nullptr/dependency-cve-triage",
             "raw": "https://emdly.com/raw/nullptr/dependency-cve-triage.md"
+        },
+        {
+            "id": "launifycorp/saas-access-review",
+            "name": "saas-access-review",
+            "category": "Security",
+            "category_slug": "security",
+            "path": "security/saas-access-review.md",
+            "description": "Runs a periodic user access review across a company's SaaS tools. Matches every account to the HR list, flags leavers, movers, unused, unknown and ownerless robot accounts, and assigns an independent reviewer to each row. Output: a decision ledger, two scripts that check completeness and prove removals from a second export, and a report with evidence for the auditor. People make every decision, and nothing is removed without a yes.",
+            "version": "v1",
+            "license": "MIT",
+            "recommended": false,
+            "security_checked": true,
+            "updated": "2026-12-27",
+            "url": "https://emdly.com/skills/launifycorp/saas-access-review",
+            "raw": "https://emdly.com/raw/launifycorp/saas-access-review.md"
         },
         {
             "id": "nullptr/threat-model-sketch",
