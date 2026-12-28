@@ -1,6 +1,6 @@
 {
-    "generated": "2026-12-27",
-    "count": 80,
+    "generated": "2026-12-28",
+    "count": 81,
     "skills": [
         {
             "id": "cartlift/abandoned-cart-sequence",
@@ -976,6 +976,21 @@
             "updated": "2026-08-30",
             "url": "https://emdly.com/skills/helpdeskly/support-reply-drafter",
             "raw": "https://emdly.com/raw/helpdeskly/support-reply-drafter.md"
+        },
+        {
+            "id": "launifycorp/structured-interview-kit",
+            "name": "structured-interview-kit",
+            "category": "Hiring",
+            "category_slug": "hiring",
+            "path": "hiring/structured-interview-kit.md",
+            "description": "Turns a job's real duties into a structured interview kit: 4-6 weighted competencies, one question list with neutral probes, a written anchor for every rating level, a legal-risk screen and a timed script. After the interviews it checks the panel's ratings with a script and writes a debrief showing disagreements, missed must-haves and gaps too small to rank. People rate and decide; the agent never scores a candidate.",
+            "version": "v1",
+            "license": "MIT",
+            "recommended": false,
+            "security_checked": true,
+            "updated": "2026-12-28",
+            "url": "https://emdly.com/skills/launifycorp/structured-interview-kit",
+            "raw": "https://emdly.com/raw/launifycorp/structured-interview-kit.md"
         },
         {
             "id": "talentloop/take-home-grader",

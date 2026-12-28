@@ -2,7 +2,7 @@
 
 Every published skill on [emdly](https://emdly.com) — Markdown playbooks for AI agents, sorted by category. Each file carries a front-matter header (owner, version, license, URLs). Install any of them with `npx @emdly/cli add owner/skill`, fetch the raw file, or connect the catalog over MCP (`claude mcp add --transport http emdly https://emdly.com/mcp`).
 
-This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 80 skills · updated 2026-12-27.
+This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 81 skills · updated 2026-12-28.
 
 ## Categories
 
@@ -16,7 +16,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 - [Email & outreach](#email-outreach) (5)
 - [Finance](#finance) (2)
 - [Game development](#game-development) (2)
-- [Hiring](#hiring) (1)
+- [Hiring](#hiring) (2)
 - [Learning](#learning) (1)
 - [Marketing](#marketing) (3)
 - [Product](#product) (1)
@@ -138,6 +138,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 
 | skill | description | version | |
 |---|---|---|---|
+| [launifycorp/structured-interview-kit](hiring/structured-interview-kit.md) | Turns a job's real duties into a structured interview kit: 4-6 weighted competencies, one question list with neutral probes, a written anchor for every rating level, a legal-risk screen and a timed script. After the interviews it checks the panel's ratings with a script and writes a debrief showing disagreements, missed must-haves and gaps too small to rank. People rate and decide; the agent never scores a candidate. | v1 | 🛡 |
 | [talentloop/take-home-grader](hiring/take-home-grader.md) | Grades take-home submissions against a rubric you define, blind to names, and writes feedback the candidate can actually use. | v4 | 🛡 |
 
 ## Learning
