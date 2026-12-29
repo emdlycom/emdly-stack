@@ -1,6 +1,6 @@
 {
-    "generated": "2026-12-28",
-    "count": 81,
+    "generated": "2026-12-29",
+    "count": 82,
     "skills": [
         {
             "id": "cartlift/abandoned-cart-sequence",
@@ -901,6 +901,21 @@
             "updated": "2026-08-30",
             "url": "https://emdly.com/skills/opsmith/sprint-retro-facilitator",
             "raw": "https://emdly.com/raw/opsmith/sprint-retro-facilitator.md"
+        },
+        {
+            "id": "launifycorp/ab-test-decision-report",
+            "name": "ab-test-decision-report",
+            "category": "Product",
+            "category_slug": "product",
+            "path": "product/ab-test-decision-report.md",
+            "description": "Turns the results of a finished A/B test into a decision report. Checks first whether the test can be read at all (split mismatch, early stopping, missing users), then runs a script that tests the main metric for a worthwhile gain and each guardrail for a tolerable loss, including per-session metrics. Output: one outcome from a fixed rule table, intervals in plain words, options and open questions. A person decides whether to ship.",
+            "version": "v1",
+            "license": "MIT",
+            "recommended": false,
+            "security_checked": true,
+            "updated": "2026-12-29",
+            "url": "https://emdly.com/skills/launifycorp/ab-test-decision-report",
+            "raw": "https://emdly.com/raw/launifycorp/ab-test-decision-report.md"
         },
         {
             "id": "deckhand/prd-sharpener",

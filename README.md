@@ -2,7 +2,7 @@
 
 Every published skill on [emdly](https://emdly.com) — Markdown playbooks for AI agents, sorted by category. Each file carries a front-matter header (owner, version, license, URLs). Install any of them with `npx @emdly/cli add owner/skill`, fetch the raw file, or connect the catalog over MCP (`claude mcp add --transport http emdly https://emdly.com/mcp`).
 
-This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 81 skills · updated 2026-12-28.
+This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 82 skills · updated 2026-12-29.
 
 ## Categories
 
@@ -19,7 +19,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 - [Hiring](#hiring) (2)
 - [Learning](#learning) (1)
 - [Marketing](#marketing) (3)
-- [Product](#product) (1)
+- [Product](#product) (2)
 - [Productivity](#productivity) (3)
 - [Research](#research) (3)
 - [SEO](#seo) (3)
@@ -159,6 +159,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 
 | skill | description | version | |
 |---|---|---|---|
+| [launifycorp/ab-test-decision-report](product/ab-test-decision-report.md) | Turns the results of a finished A/B test into a decision report. Checks first whether the test can be read at all (split mismatch, early stopping, missing users), then runs a script that tests the main metric for a worthwhile gain and each guardrail for a tolerable loss, including per-session metrics. Output: one outcome from a fixed rule table, intervals in plain words, options and open questions. A person decides whether to ship. | v1 | 🛡 |
 | [deckhand/prd-sharpener](product/prd-sharpener.md) | Turns a draft PRD into one a team can build from — problem before solution, success metric with a number, explicit non-goals, and open questions with owners. | v4 | 🛡 |
 
 ## Productivity
