@@ -2,7 +2,7 @@
 
 Every published skill on [emdly](https://emdly.com) — Markdown playbooks for AI agents, sorted by category. Each file carries a front-matter header (owner, version, license, URLs). Install any of them with `npx @emdly/cli add owner/skill`, fetch the raw file, or connect the catalog over MCP (`claude mcp add --transport http emdly https://emdly.com/mcp`).
 
-This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 82 skills · updated 2026-12-29.
+This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 83 skills · updated 2026-12-30.
 
 ## Categories
 
@@ -24,7 +24,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 - [Research](#research) (3)
 - [SEO](#seo) (3)
 - [Security](#security) (3)
-- [Support](#support) (1)
+- [Support](#support) (2)
 - [Team ops](#team-ops) (2)
 - [Ticket ops](#ticket-ops) (3)
 - [Utilities](#utilities) (1)
@@ -198,6 +198,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 
 | skill | description | version | |
 |---|---|---|---|
+| [launifycorp/help-center-gap-finder](support/help-center-gap-finder.md) | Turns closed support tickets into a ranked list of what to fix in the help center. Groups tickets by the question customers really asked, checks whether an article already answers it, and gives each question one verdict: missing, wrong, hidden, unclear, internal only, or a product problem. Output: a report with ticket evidence, a checking script, ready-to-review article drafts, and a later recheck of whether the fixes worked. Nothing is published without a person's approval. | v1 | 🛡 |
 | [helpdeskly/support-reply-drafter](support/support-reply-drafter.md) | Drafts a reply to a support ticket from the conversation and the help center — answers the actual question first, promises only what the policy allows, and escalates when it should. | v3 | 🛡 |
 
 ## Team ops

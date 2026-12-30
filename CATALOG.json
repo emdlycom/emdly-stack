@@ -1,6 +1,6 @@
 {
-    "generated": "2026-12-29",
-    "count": 82,
+    "generated": "2026-12-30",
+    "count": 83,
     "skills": [
         {
             "id": "cartlift/abandoned-cart-sequence",
@@ -976,6 +976,21 @@
             "updated": "2026-08-30",
             "url": "https://emdly.com/skills/rankcraft/seo-brief-builder",
             "raw": "https://emdly.com/raw/rankcraft/seo-brief-builder.md"
+        },
+        {
+            "id": "launifycorp/help-center-gap-finder",
+            "name": "help-center-gap-finder",
+            "category": "Support",
+            "category_slug": "support",
+            "path": "support/help-center-gap-finder.md",
+            "description": "Turns closed support tickets into a ranked list of what to fix in the help center. Groups tickets by the question customers really asked, checks whether an article already answers it, and gives each question one verdict: missing, wrong, hidden, unclear, internal only, or a product problem. Output: a report with ticket evidence, a checking script, ready-to-review article drafts, and a later recheck of whether the fixes worked. Nothing is published without a person's approval.",
+            "version": "v1",
+            "license": "MIT",
+            "recommended": false,
+            "security_checked": true,
+            "updated": "2026-12-30",
+            "url": "https://emdly.com/skills/launifycorp/help-center-gap-finder",
+            "raw": "https://emdly.com/raw/launifycorp/help-center-gap-finder.md"
         },
         {
             "id": "helpdeskly/support-reply-drafter",
