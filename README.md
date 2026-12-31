@@ -2,14 +2,14 @@
 
 Every published skill on [emdly](https://emdly.com) — Markdown playbooks for AI agents, sorted by category. Each file carries a front-matter header (owner, version, license, URLs). Install any of them with `npx @emdly/cli add owner/skill`, fetch the raw file, or connect the catalog over MCP (`claude mcp add --transport http emdly https://emdly.com/mcp`).
 
-This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 83 skills · updated 2026-12-30.
+This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 84 skills · updated 2026-12-31.
 
 ## Categories
 
 - [Code review](#code-review) (4)
 - [Copywriting](#copywriting) (5)
 - [Data & analytics](#data-analytics) (8)
-- [Design](#design) (1)
+- [Design](#design) (2)
 - [Development](#development) (15)
 - [Docs & changelogs](#docs-changelogs) (3)
 - [Ecommerce](#ecommerce) (10)
@@ -66,6 +66,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 | skill | description | version | |
 |---|---|---|---|
 | [launifycorp/design-review](design/design-review.md) | A design review is not a list of everything wrong with a page. Anyone can produce forty observations. The work is deciding which three matter, and showing why. This skill is built around that: evidenc... | v1 | ★ 🛡 |
+| [launifycorp/wcag-conformance-audit](design/wcag-conformance-audit.md) | Audits a website against all 55 Level A and AA criteria of WCAG 2.2, not just what a scanner sees. Picks a page sample by the W3C method, scans it, walks it by keyboard, and tests zoom, forms and error states. Output: a ranked issue list with fixes, a result with evidence for every criterion, two scripts (scan, consistency check) and a report that says what a person still has to check. It never declares a site compliant. | v1 | 🛡 |
 
 ## Development
 

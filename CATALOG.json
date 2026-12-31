@@ -1,6 +1,6 @@
 {
-    "generated": "2026-12-30",
-    "count": 83,
+    "generated": "2026-12-31",
+    "count": 84,
     "skills": [
         {
             "id": "cartlift/abandoned-cart-sequence",
@@ -1111,6 +1111,21 @@
             "updated": "2026-08-30",
             "url": "https://emdly.com/skills/launifycorp/design-review",
             "raw": "https://emdly.com/raw/launifycorp/design-review.md"
+        },
+        {
+            "id": "launifycorp/wcag-conformance-audit",
+            "name": "wcag-conformance-audit",
+            "category": "Design",
+            "category_slug": "design",
+            "path": "design/wcag-conformance-audit.md",
+            "description": "Audits a website against all 55 Level A and AA criteria of WCAG 2.2, not just what a scanner sees. Picks a page sample by the W3C method, scans it, walks it by keyboard, and tests zoom, forms and error states. Output: a ranked issue list with fixes, a result with evidence for every criterion, two scripts (scan, consistency check) and a report that says what a person still has to check. It never declares a site compliant.",
+            "version": "v1",
+            "license": "MIT.",
+            "recommended": false,
+            "security_checked": true,
+            "updated": "2026-12-31",
+            "url": "https://emdly.com/skills/launifycorp/wcag-conformance-audit",
+            "raw": "https://emdly.com/raw/launifycorp/wcag-conformance-audit.md"
         },
         {
             "id": "launifycorp/sprint-goal-summary",
