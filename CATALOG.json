@@ -1,6 +1,6 @@
 {
-    "generated": "2026-12-31",
-    "count": 84,
+    "generated": "2027-01-01",
+    "count": 85,
     "skills": [
         {
             "id": "cartlift/abandoned-cart-sequence",
@@ -1066,6 +1066,21 @@
             "updated": "2026-09-15",
             "url": "https://emdly.com/skills/launifycorp/competitor-landscape-brief",
             "raw": "https://emdly.com/raw/launifycorp/competitor-landscape-brief.md"
+        },
+        {
+            "id": "launifycorp/survey-preflight",
+            "name": "survey-preflight",
+            "category": "Research",
+            "category_slug": "research",
+            "path": "research/survey-preflight.md",
+            "description": "Gets a survey ready before it is sent. Ties every question to a decision with a rule agreed in advance, repairs leading, double and unanswerable questions, and runs a script that checks branching, length and whether the expected answers are enough for each group. Output: a repaired questionnaire file, a preflight report with open questions, and a pretest sheet. A person approves the launch; nothing is sent.",
+            "version": "v1",
+            "license": "MIT",
+            "recommended": false,
+            "security_checked": true,
+            "updated": "2027-01-01",
+            "url": "https://emdly.com/skills/launifycorp/survey-preflight",
+            "raw": "https://emdly.com/raw/launifycorp/survey-preflight.md"
         },
         {
             "id": "fieldnotes/user-interview-distiller",

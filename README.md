@@ -2,7 +2,7 @@
 
 Every published skill on [emdly](https://emdly.com) — Markdown playbooks for AI agents, sorted by category. Each file carries a front-matter header (owner, version, license, URLs). Install any of them with `npx @emdly/cli add owner/skill`, fetch the raw file, or connect the catalog over MCP (`claude mcp add --transport http emdly https://emdly.com/mcp`).
 
-This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 84 skills · updated 2026-12-31.
+This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 85 skills · updated 2027-01-01.
 
 ## Categories
 
@@ -21,7 +21,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 - [Marketing](#marketing) (3)
 - [Product](#product) (2)
 - [Productivity](#productivity) (3)
-- [Research](#research) (3)
+- [Research](#research) (4)
 - [SEO](#seo) (3)
 - [Security](#security) (3)
 - [Support](#support) (2)
@@ -177,6 +177,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 |---|---|---|---|
 | [launifycorp/candidate-social-research](research/candidate-social-research.md) | You own one outcome: a written findings summary that tells HR what a candidate's public LinkedIn, Instagram, Facebook and TikTok presence shows about two things, jobrelevant conduct and credential acc... | v1 | 🛡 |
 | [launifycorp/competitor-landscape-brief](research/competitor-landscape-brief.md) | You produce a decisiongrade brief on a defined set of competitors: how each positions itself, what it charges, and what it has done in the last 612 months. The outcome you own is a CEOreadable documen... | v1 | 🛡 |
+| [launifycorp/survey-preflight](research/survey-preflight.md) | Gets a survey ready before it is sent. Ties every question to a decision with a rule agreed in advance, repairs leading, double and unanswerable questions, and runs a script that checks branching, length and whether the expected answers are enough for each group. Output: a repaired questionnaire file, a preflight report with open questions, and a pretest sheet. A person approves the launch; nothing is sent. | v1 | 🛡 |
 | [fieldnotes/user-interview-distiller](research/user-interview-distiller.md) | Distills interview transcripts into claims with evidence — what was said, how often, and what it contradicts in your assumptions. | v5 | 🛡 |
 
 ## SEO
