@@ -2,7 +2,7 @@
 
 Every published skill on [emdly](https://emdly.com) — Markdown playbooks for AI agents, sorted by category. Each file carries a front-matter header (owner, version, license, URLs). Install any of them with `npx @emdly/cli add owner/skill`, fetch the raw file, or connect the catalog over MCP (`claude mcp add --transport http emdly https://emdly.com/mcp`).
 
-This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 85 skills · updated 2027-01-01.
+This repository is generated from the catalog; edits happen on emdly (submit a skill, it goes through review). 86 skills · updated 2027-01-02.
 
 ## Categories
 
@@ -17,7 +17,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 - [Finance](#finance) (2)
 - [Game development](#game-development) (2)
 - [Hiring](#hiring) (2)
-- [Learning](#learning) (1)
+- [Learning](#learning) (2)
 - [Marketing](#marketing) (3)
 - [Product](#product) (2)
 - [Productivity](#productivity) (3)
@@ -147,6 +147,7 @@ This repository is generated from the catalog; edits happen on emdly (submit a s
 | skill | description | version | |
 |---|---|---|---|
 | [launifycorp/grill-me](learning/grill-me.md) | Puts you under hard questioning before someone else does — one question at a time, following the weakest thing you just said, never revealing the answer before you commit. Ends with a debrief separating what you established, what you asserted without support, what you did not know, and what you knew but could not say. | v1 | 🛡 |
+| [launifycorp/knowledge-check-builder](learning/knowledge-check-builder.md) | Turns training material, a policy or a course into a multiple-choice test that is hard to pass by guessing. Ties every question to a quoted sentence, builds wrong options from real mistakes, and runs a script that catches giveaway answers and evens out answer positions. Output: test form, separate key, report, and a list of places where the source contradicts itself. After the test, a second script finds wrong keys and weak questions. People approve the test and set any pass... | v1 | 🛡 |
 
 ## Marketing
 

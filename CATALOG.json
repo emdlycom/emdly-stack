@@ -1,6 +1,6 @@
 {
-    "generated": "2027-01-01",
-    "count": 85,
+    "generated": "2027-01-02",
+    "count": 86,
     "skills": [
         {
             "id": "cartlift/abandoned-cart-sequence",
@@ -1186,6 +1186,21 @@
             "updated": "2026-08-30",
             "url": "https://emdly.com/skills/launifycorp/grill-me",
             "raw": "https://emdly.com/raw/launifycorp/grill-me.md"
+        },
+        {
+            "id": "launifycorp/knowledge-check-builder",
+            "name": "knowledge-check-builder",
+            "category": "Learning",
+            "category_slug": "learning",
+            "path": "learning/knowledge-check-builder.md",
+            "description": "Turns training material, a policy or a course into a multiple-choice test that is hard to pass by guessing. Ties every question to a quoted sentence, builds wrong options from real mistakes, and runs a script that catches giveaway answers and evens out answer positions. Output: test form, separate key, report, and a list of places where the source contradicts itself. After the test, a second script finds wrong keys and weak questions. People approve the test and set any pass...",
+            "version": "v1",
+            "license": "MIT",
+            "recommended": false,
+            "security_checked": true,
+            "updated": "2027-01-02",
+            "url": "https://emdly.com/skills/launifycorp/knowledge-check-builder",
+            "raw": "https://emdly.com/raw/launifycorp/knowledge-check-builder.md"
         },
         {
             "id": "launifycorp/commit-log-to-thread",
